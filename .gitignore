@@ -1,0 +1,14 @@
+# .gitignore içeriğini tamamla ve EOF ile kapat
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+.venv/
+.env
+.DS_Store
+
+# Big data (keep tracked only if needed)
+# hw2/p2/data/*
